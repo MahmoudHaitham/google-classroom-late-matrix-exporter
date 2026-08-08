@@ -1,0 +1,24 @@
+# Secrets — never commit OAuth tokens
+credentials.json
+token.json
+token_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local run outputs
+*.xlsx
+*.csv
+*.zip
+*.pdf
+*.docx
+!docs/samples/**
+!docs/screenshots/**
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db

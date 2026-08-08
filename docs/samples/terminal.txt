@@ -1,0 +1,16 @@
+$ python late_matrix_exporter.py
+
+Available courses:
+  0 — Systems Programming  |  ID: 123456789
+Enter course number: 0
+Loading students… (42)
+Loading coursework… (8 items)
+
+Processing: Assignment 1
+Processing: Assignment 2
+...
+
+Matrix written: Systems Mon 8_30_ramzy.xlsx
+  Sheet 'Matrix' — Done / Missing / Late by N days, M hours, K minutes
+  Sheet 'AssignmentMeta' — CreatedUTC, DueUTC per column
+  Red cells: turned in without attachment
